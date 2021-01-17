@@ -1,7 +1,11 @@
 # Mise en place
-## Formulaire
-> Une classe formulaire a été créé.
-## Insertion dans la base de donné
-> Un bouton submite envoi les info dans la base de donnée.
-## Validation/Retour 
-> Affichage de la validation ou non de l'envoi a la base de donnée.
+## Routage 
+### Formulaire
+> Afin d'afficher simplement chaque champ relatif à la création d'un consommateur j'ai mis en place un formulaire d'inscription.
+> Chaque champ devra se référer a la table consommateur.
+> Certain champ seront de simple champ de text et d'autre plus précis tel que des champ de mot de passe.
+### Insertion dans la base de donnée
+> Un bouton d'enregistrement est placé a la fin du formulaire.
+> Ce bouton se renverra chaque données situé dans les champs de text et traitera ses informations pour les envoyer a la base de donnée en temps que consommateur.
+### Validation/Retour 
+> Lorsque le traitement d'un consommateur est valide/invalide un message de couleur verte/rouge apparait expliquant si l'inscription a bien fonctionné.
