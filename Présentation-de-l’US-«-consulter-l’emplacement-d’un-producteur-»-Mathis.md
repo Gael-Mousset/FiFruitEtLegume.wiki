@@ -28,6 +28,6 @@ Création d’un marker qui correspond à notre position actuelle
 
 ## Comment avoir accès à la page ?
 Il y a deux moyens d’avoir accès à la page: 
-- par le biais de la page producteur en cliquant sur Me localiser 
+- par le biais de la page producteur en cliquant sur « Situer sur la carte »  
 - De même pour la page détailProducteur  
 
