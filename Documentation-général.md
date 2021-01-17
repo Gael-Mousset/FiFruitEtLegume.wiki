@@ -17,14 +17,14 @@
 et également en utilisant le nommage conventionnel pour les class et répertoires standard   
 
 ## Quels sont les User Story ?
-- Se créer un espace client
-- Consulter l'emplacement d'un producteur
-- consulter l'emplacement des producteurs 
+- Consulter la liste des producteurs
+- Consulter la liste des produits 
+- Consulter les détails d'un produit
+- Consulter les détails d'un producteur 
 - Comprendre l'intérêt de créer un compte
-- consulter la liste des producteurs
-- consulter la liste des produits 
-- consulter les détails d'un produit
-- consulter les détails d'un producteur 
+- Se créer un espace client
+- Consulter l'emplacement sur la carte d'un producteur
+- Consulter l'emplacement sur la carte des producteurs 
 
 ## Test
 Pour chaque User Story avec production fini
