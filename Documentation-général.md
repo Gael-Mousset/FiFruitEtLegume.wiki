@@ -27,10 +27,10 @@ et également en utilisant le nommage conventionnel pour les class et répertoir
 - consulter les détails d'un producteur 
 
 ## Test
-Pour chaque nouvelle US 
-> on test la route
+Pour chaque User Story avec production fini
+> On réalise un test de route
 
-> si il y a une création d'une entité, on teste ces méthodes Get
+> Si il y a une création d'une entité, on teste ces méthodes Get
 
 ## Vue global de la navigation
 ![Capture](uploads/427a4a468cfdde49199310e1be5b057c/Capture.PNG)
