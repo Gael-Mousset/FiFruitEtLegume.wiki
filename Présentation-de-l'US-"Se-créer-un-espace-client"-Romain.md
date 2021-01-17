@@ -15,6 +15,7 @@ localhost:9999/inscription
 ### Insertion dans la base de donnée
 > Un bouton d'enregistrement est placé a la fin du formulaire.
 > Ce bouton se renverra chaque données situé dans les champs de text et traitera ses informations pour les envoyer a la base de donnée en temps que consommateur.  
+
 Voici la table consommateur de la base de donnée :
 ![Capture](uploads/c9f87d68b6541ae29d3a0b7e4d2c2aa8/Capture.PNG)
 ### Validation/Retour 
