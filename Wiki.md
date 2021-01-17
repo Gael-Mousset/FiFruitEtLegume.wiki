@@ -19,7 +19,12 @@ et également en utilisant le nommage conventionnel pour les class et répertoir
 ## Quels sont les User Story ?
 - Se créer un espace client
 - Consulter l'emplacement d'un producteur
+- consulter l'emplacement des producteurs 
 - Comprendre l'intérêt de créer un compte
+- consulter la liste des producteurs
+- consulter la liste des produits 
+- consulter les détails d'un produit
+- consulter les détails d'un producteur  
 
 ## Vue global de la navigation
 ![Capture](uploads/427a4a468cfdde49199310e1be5b057c/Capture.PNG)
