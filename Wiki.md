@@ -12,7 +12,9 @@
 > ###### Mise en place de branche
 > Avant l'ajout d'une grande fonctionnalité/User Story ou lors de grande modification de code, nous mettons en place une branche et nous effectuons un merge lorsque la fonctionnalités est finalisée.
 
-> 
+> ###### Respect des nommage des class et des répertoires
+> Avant de nommer un fichier ou répertoire, on réfléchis à quelle fonctionnalité ou personnat elle appartient.
+et également en utilisant le nommage conventionnel pour les class et répertoires standard   
 
 ## Quels sont les User Story ?
 - Se créer un espace client
