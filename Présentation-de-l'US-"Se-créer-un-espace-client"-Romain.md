@@ -15,6 +15,7 @@ localhost:9999/inscription
 ### Insertion dans la base de donnée
 > Un bouton d'enregistrement est placé a la fin du formulaire.
 > Ce bouton se renverra chaque données situé dans les champs de text et traitera ses informations pour les envoyer a la base de donnée en temps que consommateur.
+![Capture](uploads/c9f87d68b6541ae29d3a0b7e4d2c2aa8/Capture.PNG)
 ### Validation/Retour 
 > Chacun des champs du formulaire devrons être rempli s'ils sont nécessaire a l'insertion d'un consommateur dans la base de donnée. 
 > Lorsque le traitement d'un consommateur est valide/invalide un message de couleur verte/rouge apparait expliquant si l'inscription a bien fonctionné.
