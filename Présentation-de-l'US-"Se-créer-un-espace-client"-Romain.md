@@ -1,4 +1,6 @@
 # Mise en place
+## Présentation
+//TODO example mapping
 ## Routage
 > Le routage est simple un lien sera placé dans un bouton nommé **"inscription"** dans la barre de navigation.
 > Le nom de la route est :
