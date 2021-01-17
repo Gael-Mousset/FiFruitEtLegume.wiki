@@ -1,6 +1,6 @@
-![Capture](uploads/387f51b53e4a5a2664524e4dc8d2b656/Capture.PNG)# Mise en place
+# Mise en place
 ## Présentation
-//TODO example mapping
+![Capture](uploads/387f51b53e4a5a2664524e4dc8d2b656/Capture.PNG)
 ## Routage
 > Le routage est simple un lien sera placé dans un bouton nommé **"inscription"** dans la barre de navigation.
 > Le nom de la route est :
