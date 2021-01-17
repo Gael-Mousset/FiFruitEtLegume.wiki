@@ -9,8 +9,10 @@
 > - [REFA] Refactoring de code.
 > - [DIVE] Quand aucun des tags précédant ne correspond à la tâche.
 
->  ###### Mise en place de branche
+> ###### Mise en place de branche
 > Avant l'ajout d'une grande fonctionnalité/User Story ou lors de grande modification de code, nous mettons en place une branche et nous effectuons un merge lorsque la fonctionnalités est finalisée.
+
+> 
 
 ## Quels sont les User Story ?
 - Se créer un espace client
