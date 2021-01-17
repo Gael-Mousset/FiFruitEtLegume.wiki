@@ -6,6 +6,10 @@ En tant qu’utilisateur, je veux pouvoir consulter la position d’un producteu
 voir exemple mapping de  l'US:![image](uploads/690d5df2b525951b8207517eb1cf201d/image.png)
 
 ## Diagramme de classes de conception
+Dans cette US, nous avons seulement besoin de la Class Producteur et essentiellement des attribut lat et lng pour pouvoir placer le producteur sur la carte. ![image](uploads/f079add5c06c664a44090a02ecebf78b/image.png)
+
+## Maquette 
+![image](uploads/67777406911659f722e233214154c598/image.png)
 
 ## Mise en place du contrôleur/Routage
  Dans cette parti, on veut avoir accès au entité du producteur pour avoir son nom, prénom, adresse, téléphone et sa position en lng et lat.
@@ -52,3 +56,5 @@ Il y a deux moyens d’avoir accès à la page:
 - De même pour la page détailProducteur 
 ![image](uploads/ab40d37f7ecd505b8ae428db8cdebd13/image.png) 
 
+## Rendu final de la page 
+![image](uploads/36320f86df6f26227d844b078841a259/image.png)
