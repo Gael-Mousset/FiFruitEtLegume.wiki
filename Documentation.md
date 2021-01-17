@@ -1,4 +1,14 @@
 # Présentation des User Story
+## Bonne pratique mise en place
+#### Bonne pratique GIT
+> Les commentaires de commit
+> - [ADD] Ajout d’une fonctionnalité.
+> - [EDIT] Modification d’une fonctionnalité.
+> - [DEL] Suppression d’une fonctionnalité ou fichier.
+> - [FIX] Correction d’un bug.
+> - [REFA] Refactoring de code.
+> - [DIVE] Quand aucun des tags précédant ne correspond à la tâche.
+
 ## Quels sont les User Story ?
 - Se créer un espace client
 - Consulter l'emplacement d'un producteur
@@ -6,4 +16,3 @@
 
 ## Vue global de la navigation
 ![Capture](uploads/427a4a468cfdde49199310e1be5b057c/Capture.PNG)
-## 
