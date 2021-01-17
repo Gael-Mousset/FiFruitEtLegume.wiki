@@ -29,10 +29,13 @@ Ainsi qu’afficher la carte
 
 ### Parti JavaScript (Création et animation d’une carte LeafLet)
 Création de la carte et sélection d’un Template 
+![image](uploads/e51f1d056360f392513da7fce577a9a7/image.png)
 
 Création d’un marker qui correspond à la position du producteur 
+![image](uploads/50b3e9200cee7a7908820c0e26d1ab03/image.png)
 
 Création d’un marker qui correspond à notre position actuelle 
+![image](uploads/cbd28fede0420e585587b298ebee2aba/image.png)
 
 ## Test 
 Dans cette US les seuls tests utile sont le test de routage  ![image](uploads/aca8b8b691769d5b7de7ef9e1bdf4ca4/image.png)
@@ -44,6 +47,8 @@ exemple d'une partie du code:
 
 ## Comment avoir accès à la page ?
 Il y a deux moyens d’avoir accès à la page: 
-- par le biais de la page producteur en cliquant sur « Situer sur la carte »  
-- De même pour la page détailProducteur  
+- par le biais de la page producteur en cliquant sur « Situer sur la carte »  ![image](uploads/a51b160e1cc6b39c749086bbde8cfe94/image.png)
+
+- De même pour la page détailProducteur 
+![image](uploads/ab40d37f7ecd505b8ae428db8cdebd13/image.png) 
 
