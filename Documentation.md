@@ -9,6 +9,7 @@
 > - [REFA] Refactoring de code.
 > - [DIVE] Quand aucun des tags précédant ne correspond à la tâche.
 
+>
 ## Quels sont les User Story ?
 - Se créer un espace client
 - Consulter l'emplacement d'un producteur
