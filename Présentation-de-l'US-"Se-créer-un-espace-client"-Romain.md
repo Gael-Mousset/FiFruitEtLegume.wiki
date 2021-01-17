@@ -1,5 +1,11 @@
 # Mise en place
-## Routage 
+## Routage
+> Le routage est simple un lien sera placé dans un bouton nommé **"inscription"** dans la barre de navigation.
+> Le nom de la route est :
+```php 
+localhost:9999/inscription
+```
+## Explication
 ### Formulaire
 > Afin d'afficher simplement chaque champ relatif à la création d'un consommateur j'ai mis en place un formulaire d'inscription.
 > Chaque champ devra se référer a la table consommateur.
