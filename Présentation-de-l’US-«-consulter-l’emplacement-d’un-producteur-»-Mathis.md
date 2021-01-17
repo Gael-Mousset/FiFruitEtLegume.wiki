@@ -14,7 +14,7 @@ Dans cette US, nous avons seulement besoin de la Class Producteur et essentielle
 ## Mise en place du contrôleur/Routage
  Dans cette parti, on veut avoir accès au entité du producteur pour avoir son nom, prénom, adresse, téléphone et sa position en lng et lat.
 
-La route de la page doit être: localhost:9999/carteproducteur  
+La route de la page doit être: ```php localhost:9999/carteproducteur ```
 
 Parti du code correspondant :
 ![image](uploads/54010537438de651ce924d3c94856ccc/image.png)
@@ -51,7 +51,7 @@ exemple d'une partie du code:
 
 ## Comment avoir accès à la page ?
 Il y a deux moyens d’avoir accès à la page: 
-- par le biais de la page producteur en cliquant sur « Situer sur la carte »  ![image](uploads/a51b160e1cc6b39c749086bbde8cfe94/image.png)
+- par le biais de la page producteur en cliquant sur ``` Situer sur la carte ```  ![image](uploads/a51b160e1cc6b39c749086bbde8cfe94/image.png)
 
 - De même pour la page détailProducteur 
 ![image](uploads/ab40d37f7ecd505b8ae428db8cdebd13/image.png) 
