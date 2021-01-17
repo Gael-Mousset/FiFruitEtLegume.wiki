@@ -24,7 +24,12 @@ et également en utilisant le nommage conventionnel pour les class et répertoir
 - consulter la liste des producteurs
 - consulter la liste des produits 
 - consulter les détails d'un produit
-- consulter les détails d'un producteur  
+- consulter les détails d'un producteur 
+
+## Test
+Pour chaque nouvelle US 
+> on test la route
+> si il y a une création d'une entité, on teste ces méthodes Get
 
 ## Vue global de la navigation
 ![Capture](uploads/427a4a468cfdde49199310e1be5b057c/Capture.PNG)
