@@ -22,11 +22,18 @@ et également en utilisant le nommage conventionnel pour les class et répertoir
 - Consulter les détails d'un producteur
 - Consulter l'emplacement sur la carte d'un producteur
 
+#### Romain
 - Consulter la liste des produits 
 - Consulter les détails d'un produit
-- Comprendre l'intérêt de créer un compte
 - Se créer un espace client
+
+#### Gael
 - Consulter l'emplacement sur la carte des producteurs 
+
+#### Nhan 
+
+#### autre 
+- Comprendre l'intérêt de créer un compte
 
 ## Test
 Pour chaque User Story avec production fini
