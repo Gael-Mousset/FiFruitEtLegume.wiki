@@ -16,16 +16,24 @@
 > Avant de nommer un fichier ou répertoire, on réfléchis à quelle fonctionnalité ou personnat elle appartient.
 et également en utilisant le nommage conventionnel pour les class et répertoires standard   
 
-## Quels sont les User Story ?
+## Quels sont les User Story / travail effectué 
 #### Mathis
 - Consulter la liste des producteurs
 - Consulter les détails d'un producteur
 - Consulter l'emplacement sur la carte d'un producteur
+- Consulter la page d'accueil
+- Mise en place de git 
+- Création des Controller index/producteur/produit
+- Création base de donnée(entité producteur/produit)  
+- Création des .twig
+- Création des feuilles de style
+- Création des Fixtures 
 
 #### Romain
 - Consulter la liste des produits 
 - Consulter les détails d'un produit
 - Se créer un espace client
+- Mise en place de git 
 
 #### Gael
 - Consulter l'emplacement sur la carte des producteurs 
