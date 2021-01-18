@@ -17,13 +17,15 @@
 et également en utilisant le nommage conventionnel pour les class et répertoires standard   
 
 ## Quels sont les User Story ?
+#### Mathis
 - Consulter la liste des producteurs
+- Consulter les détails d'un producteur
+- Consulter l'emplacement sur la carte d'un producteur
+
 - Consulter la liste des produits 
 - Consulter les détails d'un produit
-- Consulter les détails d'un producteur 
 - Comprendre l'intérêt de créer un compte
 - Se créer un espace client
-- Consulter l'emplacement sur la carte d'un producteur
 - Consulter l'emplacement sur la carte des producteurs 
 
 ## Test
