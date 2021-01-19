@@ -17,6 +17,5 @@ localhost:9999/carte
 
 Voici la table producteur de la base de donnée :
 Dans cette US, nous avons seulement besoin de la Class Producteur et essentiellement des attribut lat et lng pour pouvoir placer le producteur sur la carte. ![image](uploads/f079add5c06c664a44090a02ecebf78b/image.png)
-### Validation/Retour 
-> Chacun des champs du formulaire devrons être rempli s'ils sont nécessaire a l'insertion d'un consommateur dans la base de donnée. 
-> Lorsque le traitement d'un consommateur est valide/invalide un message de couleur verte/rouge apparait expliquant si l'inscription a bien fonctionné.
+### Affichage 
+![pws2](uploads/9c5b42d1febaf0a767dd737118e7ce33/pws2.PNG)
