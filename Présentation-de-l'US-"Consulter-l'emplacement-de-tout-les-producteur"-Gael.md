@@ -10,11 +10,10 @@ localhost:9999/carte
 ## Explication
 ### Carte
 > Affichage simple de la carte au centre de la page.
-> Chaque champ devra se référer a la table consommateur.
-> Certain champ seront de simple champ de text et d'autre plus précis tel que des champ de mot de passe.
-### Insertion dans la base de donnée
-> Un bouton d'enregistrement est placé a la fin du formulaire.
-> Ce bouton se renverra chaque données situé dans les champs de text et traitera ses informations pour les envoyer a la base de donnée en temps que consommateur.  
+> La carte et center sur la rochelle et des point de géolocalisation apparence sur la carte de manier visible.  
+> un fois clique dessue les point de géolocalisation afficherons les information du producteur concerner dans une bulle. 
+### Récupération dans la base de donnée
+> les information relative à la géolocalisation serons prie dans la basse de donné aussi que les information du producteur pour être afficher.    
 
 Voici la table consommateur de la base de donnée :
 ![Capture](uploads/c9f87d68b6541ae29d3a0b7e4d2c2aa8/Capture.PNG)
