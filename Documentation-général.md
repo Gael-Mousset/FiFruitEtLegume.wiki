@@ -40,9 +40,12 @@ et également en utilisant le nommage conventionnel pour les class et répertoir
 - US Consulter l'emplacement sur la carte des producteurs 
 
 #### Nhan 
+- Consulter la liste des offres
+- Mise en page du site d'accueil 
 
 #### autre 
 - Comprendre l'intérêt de créer un compte
+
 
 ## Test
 Pour chaque User Story avec production fini
