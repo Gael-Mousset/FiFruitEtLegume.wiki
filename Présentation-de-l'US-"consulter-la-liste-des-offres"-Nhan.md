@@ -12,8 +12,9 @@ Nous avons refait le user-story ainsi que la maquette
 ![maquette](uploads/ebff817ff3f776fd3b71d153c2a04cfb/maquette.PNG)
 #### Diagramme de classes:
 Dans cette US, nous avons seulement besoin de la Class Produit.
-L'attribut "type" pour déterminer le type de l'offre, "prix" pour consulter son prix et "photo" pour l'affichage de sa photo.
-[bd_produit](uploads/28f391ce8cdacef10192be10fc44f3c6/bd_produit.PNG)
+L'attribut "type" pour déterminer le type de l'offre, "prix" pour consulter son prix et "photo" , "nom" pour l'affichage.
+
+![bd_produit](uploads/28f391ce8cdacef10192be10fc44f3c6/bd_produit.PNG)
 ## Code
 ### Routage
 > Le nom de la route est :
