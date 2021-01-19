@@ -8,8 +8,8 @@
 localhost:9999/carte
 ```
 ## Explication
-### Formulaire
-> Afin d'afficher simplement chaque champ relatif à la création d'un consommateur j'ai mis en place un formulaire d'inscription.
+### Carte
+> Affichage simple de la carte au centre de la page.
 > Chaque champ devra se référer a la table consommateur.
 > Certain champ seront de simple champ de text et d'autre plus précis tel que des champ de mot de passe.
 ### Insertion dans la base de donnée
