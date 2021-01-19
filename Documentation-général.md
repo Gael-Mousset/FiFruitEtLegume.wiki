@@ -36,7 +36,8 @@ et également en utilisant le nommage conventionnel pour les class et répertoir
 - Mise en place de git 
 
 #### Gael
-- Consulter l'emplacement sur la carte des producteurs 
+- Mise en place de l'affichage 
+- US Consulter l'emplacement sur la carte des producteurs 
 
 #### Nhan 
 
